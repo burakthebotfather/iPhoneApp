@@ -12,9 +12,7 @@ from oauth2client.service_account import ServiceAccountCredentials
 logging.basicConfig(level=logging.INFO)
 
 # Токен бота из переменной окружения
-BOT_TOKEN = os.environ.get("BOT_TOKEN")
-if not BOT_TOKEN:
-    raise ValueError("BOT_TOKEN is not set in environment variables")
+BOT_TOKEN = "8126298982:AAGOyc0xFB_hC9ZBWQEdBs9tHJhjGD1vRys"
 
 # Google Sheets настройки
 scope = ["https://spreadsheets.google.com/feeds", "https://www.googleapis.com/auth/drive"]
